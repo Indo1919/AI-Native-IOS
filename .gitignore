@@ -1,0 +1,18 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Scratch, captures and backups
+.review/
+*.bak
+*.orig
+*.tmp
+
+# Earlier image sets index.html no longer uses (kept on disk, left out of the repo).
+# If a page starts using one again, remove its line here so it gets committed.
+cs/aiios-d[1-5]-*
+cs/aiios-t-*
+cs/aiios-v2-home*
